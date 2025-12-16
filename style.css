@@ -1,0 +1,97 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #090905c8;
+}
+
+#head {
+    font-size: 4rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-shadow: 1px 1px 2px rgb(108, 108, 108);
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 5px solid;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: #171716c8;
+    box-shadow: 0px 15px 20px 5px #090905c8;
+}
+
+#display {
+    font-size: 4.3rem;
+    color: rgb(214, 208, 208);
+    font-family: monospace;
+    text-shadow: 2px 2px 2px black;
+    margin-bottom: 25px;
+}
+
+#controls button {
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 10px;
+    outline: none;
+    border: 4px solid black;
+    margin: 5px;
+    cursor: pointer;
+    font-family: monospace;
+    color: white;
+    min-width: 125px;
+    box-shadow: 5px 5px 15px 2px #090905c8;
+    transition: background-color 0.5s ease;
+}
+
+#start {
+    background-color: rgb(7, 61, 7);
+}
+
+#stop {
+    background-color: rgb(74, 7, 7);
+}
+
+#reset {
+    background-color: rgb(9, 9, 70);
+}
+
+#lap{
+    background-color: rgb(113, 113, 9);
+}
+
+#start:hover {
+    background-color: rgb(6, 71, 6);
+}
+
+#stop:hover {
+    background-color: rgb(95, 10, 10);
+}
+
+#reset:hover {
+    background-color: rgb(10, 10, 112);
+}
+#lap:hover{
+    background-color: rgb(152, 152, 13);
+}
+
+#laps{
+    display: flex;
+    flex-direction: column;
+    margin-top: 2rem;
+    gap:5px;
+    min-width: 80%;
+}
+#laps li{
+    font-size: 2rem;
+    border:3px solid black;
+    color: rgb(187, 182, 182);
+    padding: 7px 8px;
+    list-style: none;
+    background-color: #171716c8;
+    border-radius:10px;
+    box-shadow: 2px 0px 50px 2px #090905c8;
+
+}
